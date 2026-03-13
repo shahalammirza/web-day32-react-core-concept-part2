@@ -8,9 +8,13 @@ export default function Counter (){
         setCount(newNumber)
     }
 
+    const cricketStyle = {
+        border: "2px solid red"
+    }
+
     return(
 
-        <div>
+        <div style={cricketStyle}>
             <h3>Count: {count}</h3>
             <button onClick={handleAdd}>Add</button>
         </div>

@@ -1,6 +1,8 @@
 import { useState } from 'react'
 
 import Counter from './Counter'
+import BatsMan from './Batsman'
+import Bowlers from './Bowlers'
 
 import './App.css'
 
@@ -25,6 +27,8 @@ function App() {
 
   return (
     <>
+      <Bowlers></Bowlers>
+      <BatsMan></BatsMan>
       <Counter></Counter>
 
 
